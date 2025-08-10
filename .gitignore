@@ -3,3 +3,6 @@
 
 #Composer
 composer.phar
+
+#Vendor
+/vendor
