@@ -1,0 +1,5 @@
+#PhpStorm Settings
+.idea
+
+#Composer
+composer.phar
