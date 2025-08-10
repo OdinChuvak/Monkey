@@ -6,3 +6,6 @@ composer.phar
 
 #Vendor
 /vendor
+
+#Env
+.env
